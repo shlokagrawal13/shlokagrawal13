@@ -12,6 +12,7 @@ I came up with the idea for CoBuddy, founded it, and built the frontend and its 
 
 ## Earlier work
 
+- **Digdarshan** — An AI-assisted news publishing platform. [Admin portal (sign-in required)](https://digdarshanadmin.vercel.app/admin/login).
 - **[FixonWealth](https://github.com/shlokagrawal13/fixonwealth)** — An earlier web project.
 
 ## Tools I work with
