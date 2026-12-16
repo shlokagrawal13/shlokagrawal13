@@ -16,6 +16,7 @@ A platform connecting customers and verified companions, with mobile apps for di
 
 - **Digdarshan** · An automated Hindi news publishing platform that pulls from RSS feeds, uses AI to generate articles, and schedules publication. [Public website](https://digdarshan.vercel.app/) · [Admin portal (sign-in required)](https://digdarshanadmin.vercel.app/admin/login)
 - **[FixonWealth](https://github.com/shlokagrawal13/fixonwealth)** · A React and Vite website for an investment services business, with service and pricing pages and a contact flow.
+- **Tourmates · Frontend Developer (2025–2026)** — Built responsive hotel-booking interfaces in React and integrated booking APIs.
 
 ## Tools I work with
 
