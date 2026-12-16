@@ -1,19 +1,21 @@
 # Shlok Agrawal
 
-I'm a full-stack developer and the founder of **CoBuddy** and **Organic Marketing OS**. I turn product ideas into working applications, from early feature decisions and frontend architecture to implementation and testing.
+**Founder of CoBuddy and Organic Marketing OS · Full-stack developer**
 
-## What I'm building
+I build products from the first feature decisions through implementation and testing. My current focus is Organic Marketing OS, while I coordinate development of CoBuddy’s customer and companion apps.
+
+## What I’m building
 
 ### [Organic Marketing OS](https://github.com/shlokagrawal13/organic-marketing-os)
-My main focus right now. I founded Organic Marketing OS and built it from the ground up. It’s a workspace for planning content, creating videos, and managing publishing workflows. I lead product and engineering, from deciding what to build to developing and testing it. The codebase uses TypeScript, Next.js, NestJS, PostgreSQL, and Redis, with automated tests for application flows, upgrades, and recovery.
+A workspace for planning content, creating videos, and managing publishing workflows. I founded it, built it from the ground up, and lead product and engineering.
 
-### CoBuddy
-I came up with the idea for CoBuddy, founded it, and built the frontend and its underlying structure. My teammates helped build the backend. Today, I coordinate the team working on the customer and companion mobile apps while I focus on Organic Marketing OS.
+### [CoBuddy](https://github.com/CoBuddyHQ) · In development
+A platform connecting customers and verified companions, with mobile apps for discovery, bookings, and session management. I founded CoBuddy and built the initial frontend architecture. I now coordinate development with the team. The linked GitHub organization has the project overview.
 
 ## Earlier work
 
-- **Digdarshan** — An AI-assisted news publishing platform. [Public website](https://digdarshan.vercel.app/) · [Admin portal (sign-in required)](https://digdarshanadmin.vercel.app/admin/login).
-- **[FixonWealth](https://github.com/shlokagrawal13/fixonwealth)** — An earlier web project.
+- **Digdarshan** · An automated Hindi news publishing platform that pulls from RSS feeds, uses AI to generate articles, and schedules publication. [Public website](https://digdarshan.vercel.app/) · [Admin portal (sign-in required)](https://digdarshanadmin.vercel.app/admin/login)
+- **[FixonWealth](https://github.com/shlokagrawal13/fixonwealth)** · A React and Vite website for an investment services business, with service and pricing pages and a contact flow.
 
 ## Tools I work with
 
