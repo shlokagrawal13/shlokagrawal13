@@ -1,39 +1,19 @@
-# 👋 Hi, I’m Shlok Agrawal!
+# Shlok Agrawal
 
-I’m a passionate MERN Stack Developer with real-world project experience.
+I'm a full-stack developer and the founder of **CoBuddy** and **Organic Marketing OS**. I turn product ideas into working applications, from early feature decisions and frontend architecture to implementation and testing.
 
-🚀 I love building full-stack web applications using:
-- React.js (Frontend)
-- Node.js / Express.js (Backend)
-- MongoDB (Database)
+## What I'm building
 
-💻 Some of My Projects:
-- 🌐 [fixonwealth.in](https://www.fixonwealth.in/) (Live Website)
-- 🌐 [allindiapanchayatparishad.com](https://allindiapanchayatparishad.com) (Live Website)
-- 📰 News Portal (React.js)
+### [Organic Marketing OS](https://github.com/shlokagrawal13/organic-marketing-os)
+My main focus right now. I founded Organic Marketing OS and built it from the ground up. It’s a workspace for planning content, creating videos, and managing publishing workflows. I lead product and engineering, from deciding what to build to developing and testing it. The codebase uses TypeScript, Next.js, NestJS, PostgreSQL, and Redis, with automated tests for application flows, upgrades, and recovery.
 
-💡 I believe in clean code, scalable solutions, and client satisfaction.
+### CoBuddy
+I came up with the idea for CoBuddy, founded it, and built the frontend and its underlying structure. My teammates helped build the backend. Today, I coordinate the team working on the customer and companion mobile apps while I focus on Organic Marketing OS.
 
-📫 **Let’s Connect!**
-- 💼 [LinkedIn](https://www.linkedin.com/in/shlokagrawal13) 
-- 📧 Email: [shlokagrawal94@gmail.com]
+## Earlier work
 
----
+- **[FixonWealth](https://github.com/shlokagrawal13/fixonwealth)** — An earlier web project.
 
-⚡ Learning every day. Let’s build something awesome together!
+## Tools I work with
 
-
-<!--
-**shlokagrawal13/shlokagrawal13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+TypeScript · React / Next.js · React Native · Node.js / NestJS · PostgreSQL · Prisma · Redis · Docker · GitHub Actions
